@@ -11,10 +11,6 @@ ui.hero("Titanic dashboard", "418 passengers from the Kaggle Titanic test split:
         "were, what they paid, and who they travelled with.", "🚢",
         ["418 passengers", "3 classes", "3 ports"])
 
-if not st.session_state.get("titanic_snow"):   # a little North Atlantic weather
-    st.session_state.titanic_snow = True
-    st.snow()
-
 # --- filters ------------------------------------------------------------------
 with st.sidebar:
     st.subheader("Filters")

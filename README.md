@@ -44,7 +44,6 @@ Each dashboard and the classifier also has an **AI insights** button, where Gemi
 - Cards fade in and lift on hover, and metric cards appear one after another.
 - Buttons glow, and tab underlines slide.
 - Gemini answers stream in word by word, and a toast pops up when they finish.
-- Balloons greet you on first visit and celebrate a 100% test score. The Titanic page opens with snow.
 - Animations turn off automatically if your system has *reduce motion* enabled.
 
 All custom styling lives in [`core/ui.py`](core/ui.py).

@@ -8,11 +8,6 @@ ui.hero("Data Science Project",
         "and a Gemini-powered assistant that answers questions about the data.",
         "📊", ["Streamlit", "scikit-learn", "Plotly", "Google Gemini"])
 
-if not st.session_state.get("welcomed"):
-    st.session_state.welcomed = True
-    st.balloons()
-    st.toast("Welcome! Pick a page from the sidebar.", icon=":material/waving_hand:")
-
 iris, titanic = load_iris(), load_titanic()
 
 col1, col2 = st.columns(2)

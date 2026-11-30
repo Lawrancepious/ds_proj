@@ -69,8 +69,7 @@ m3.metric("Misclassified", int((pred != y_te).sum()))
 run_id = (model_name, test_size)
 if acc == 1.0 and st.session_state.get("celebrated") != run_id:
     st.session_state.celebrated = run_id
-    st.balloons()
-    st.toast(f"Perfect score! {model_name} got every test flower right.", icon=":material/celebration:")
+    st.toast(f"Perfect score: {model_name} classified every test flower correctly.", icon=":material/check_circle:")
 
 labels = list(IRIS_COLORS)
 c1, c2 = st.columns(2)
